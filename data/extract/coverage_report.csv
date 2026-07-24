@@ -1,0 +1,13 @@
+file,total_entries,has_negotiated,device_total,device_has_allowed,device_pct_allowed,device_has_allowed_numeric,device_pct_allowed_numeric,procedure_total,procedure_has_allowed,procedure_pct_allowed,procedure_has_allowed_numeric,procedure_pct_allowed_numeric,other_total,other_has_allowed,other_pct_allowed,other_has_allowed_numeric,other_pct_allowed_numeric
+62-1682198_MEDICAL-CITY-DALLAS_standardcharges.json,5102251,5102251,1439367,0,0.0,0,0.0,2413768,140,0.0058,17,0.0007,1249116,206,0.0165,114,0.0091
+751837454_baylor-university-medical-center_standardcharges.xls,1851131,1850924,696643,0,0.0,0,0.0,94827,5,0.0053,0,0.0,1059661,306,0.0289,44,0.0042
+753175630_the-university-of-texas-southwestern-medical-center-at-dallas_standardcharges.csv,5431906,5431906,2824299,158881,5.6255,87610,3.102,973387,6907,0.7096,1768,0.1816,1634220,4292,0.2626,787,0.0482
+75-6000439_jps-health-network_standardcharges.csv,168696,144056,5445,0,0.0,0,0.0,42331,3274,7.7343,152,0.3591,120920,2983,2.4669,1256,1.0387
+756004221_parkland-health_standardcharges.csv,1565811,1517377,642685,109243,16.9979,66204,10.3012,595690,49296,8.2754,20032,3.3628,327436,2113,0.6453,823,0.2513
+62-1682202_MEDICAL-CITY-FORT-WORTH_standardcharges.json,5938258,5938258,2254262,0,0.0,0,0.0,2200175,82,0.0037,16,0.0007,1483821,153,0.0103,52,0.0035
+62-1682203_MEDICAL-CITY-PLANO_standardcharges.json,4917760,4917760,1542370,0,0.0,0,0.0,2202447,70,0.0032,5,0.0002,1172943,190,0.0162,83,0.0071
+750800661_MethodistDallasMedicalCenter_standardcharges.csv,1171521,1171521,574711,34043,5.9235,20816,3.622,376627,6293,1.6709,950,0.2522,220183,1115,0.5064,160,0.0727
+751047527_texas-health-presbyterian-hospital-dallas_standardcharges.csv,8350874,8350874,6614329,155619,2.3528,45,0.0007,552506,2718,0.4919,587,0.1062,1184039,3267,0.2759,383,0.0323
+452694620_texas-health-huguley-hospital-fort-worth-south_standardcharges.json,95452,90555,1058,0,0.0,0,0.0,13262,662,4.9917,40,0.3016,81132,355,0.4376,153,0.1886
+750800661_MethodistCharltonMedicalCenter_standardcharges.csv,732465,732465,304053,180,0.0592,0,0.0,316593,4122,1.302,557,0.1759,111819,679,0.6072,78,0.0698
+752770738-1770514077_texas-health-presbyterian-hospital-plano_standardcharges.csv,7366704,7366704,5827627,152377,2.6147,1555,0.0267,494234,2565,0.519,538,0.1089,1044843,2998,0.2869,366,0.035

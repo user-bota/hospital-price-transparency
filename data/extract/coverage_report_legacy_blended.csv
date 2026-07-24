@@ -1,0 +1,5 @@
+file,total_entries,has_negotiated,has_allowed_amount,pct_allowed_amount,has_allowed_numeric_count,pct_allowed_numeric_count
+62-1682198_MEDICAL-CITY-DALLAS_standardcharges.json,5102251,5102251,346,0.0068,131,0.0026
+753175630_the-university-of-texas-southwestern-medical-center-at-dallas_standardcharges.csv,5431906,5431906,170080,3.1311,90165,1.6599
+752834135_baylor-scott--white-heart-and-vascular-hospital--dallas_standardcharges.xls,1558536,1558359,15,0.001,8,0.0005
+751837454_baylor-university-medical-center_standardcharges.xls,1851131,1850924,311,0.0168,44,0.0024

@@ -1,0 +1,103 @@
+description,code,code_type,code_category,setting,gross_charge,discounted_cash,minimum,maximum,payer_name,plan_name,standard_charge_dollar,standard_charge_percentage,standard_charge_algorithm,median_amount,10th_percentile,90th_percentile,count,methodology,additional_payer_notes
+HC COMPREHENSIVE METABOLIC PANEL - CMP,80053,HCPCS,other,both,794.49,794.49,,,,,,,,,,,,,
+HC COMPLETE CBC & AUTO WBC DIFF,85025,HCPCS,other,both,265.15,265.15,,,,,,,,,,,,,
+"HC CT SCAN,ABDOMEN AND PELVIS,W CONTRAST",74177,HCPCS,other,both,10563.14,10563.14,,,,,,,,,,,,,
+"HC KNEE SCOPE,MED/LAT MENISECTOMY",29881,HCPCS,other,both,21427.02,21427.02,,,,,,,,,,,,,
+HC COLONOSCOPY FLX DX W/COLLJ SPEC WHEN PFRMD,45378,HCPCS,other,both,8607.73,8607.73,,,,,,,,,,,,,
+HC COLONOSCOPY W/BIOPSY SINGLE/MULTIPLE,45380,HCPCS,other,both,8895.96,8895.96,,,,,,,,,,,,,
+HC XCAPSL CTRC RMVL INSJ IO LENS PROSTH W/O ECP,66984,HCPCS,other,both,19267.03,19267.03,,,,,,,,,,,,,
+HC MRI BRAIN,70551,HCPCS,other,both,3430.49,3430.49,,,,,,,,,,,,,
+HC MRI BRAIN COMBO,70553,HCPCS,other,both,5412.37,5412.37,,,,,,,,,,,,,
+Cataract surg w/iol 1 stage,66984,HCPCS,other,outpatient,,,2135.08,13962.97,Bcbs,Blue Advantage Hmo,2135.08,,,,,,,fee schedule,
+Cataract surg w/iol 1 stage,66984,HCPCS,other,outpatient,,,2135.08,13962.97,Bcbs,Blue Essentials Network Hmo,4363.17,,,,,,,fee schedule,
+Cataract surg w/iol 1 stage,66984,HCPCS,other,outpatient,,,2135.08,13962.97,Bcbs,Ppo,4848.42,,,,,,,fee schedule,
+Cataract surg w/iol 1 stage,66984,HCPCS,other,outpatient,,,2135.08,13962.97,Bcbs,Traditional,13962.97,,,,,,,fee schedule,
+Cataract surg w/iol 1 stage,66984,HCPCS,other,outpatient,,,2135.08,13962.97,Superior Healthplan,Ambetter Exchange,4644.32,,,,,,,fee schedule,APC
+Cataract surg w/iol 1 stage,66984,HCPCS,other,outpatient,,,2135.08,13962.97,Unitedhealthcare,All Commercial Plans,4781.0,,,,,,,fee schedule,
+Cataract surg w/iol 1 stage,66984,HCPCS,other,outpatient,,,2135.08,13962.97,Unitedhealthcare,Options Ppo,6245.0,,,,,,,fee schedule,
+Comprehen metabolic panel,80053,HCPCS,other,outpatient,,,10.56,51.15,Aetna,Fully Insured Other Commercial Plan,32.14,,,,,,,fee schedule,
+Comprehen metabolic panel,80053,HCPCS,other,outpatient,,,10.56,51.15,Aetna,Hmo/Pos/Ppo,46.99,,,,,,,fee schedule,
+Comprehen metabolic panel,80053,HCPCS,other,outpatient,,,10.56,51.15,Aetna,Self Insured Other Commercial Plan,35.43,,,,,,,fee schedule,
+Comprehen metabolic panel,80053,HCPCS,other,outpatient,,,10.56,51.15,Bcbs,Blue Advantage Hmo,16.55,,,,,,,fee schedule,
+Comprehen metabolic panel,80053,HCPCS,other,outpatient,,,10.56,51.15,Bcbs,Blue Essentials Network Hmo,20.58,,,,,,,fee schedule,
+Comprehen metabolic panel,80053,HCPCS,other,outpatient,,,10.56,51.15,Bcbs,Ppo,22.87,,,,,,,fee schedule,
+Comprehen metabolic panel,80053,HCPCS,other,outpatient,,,10.56,51.15,Bcbs,Traditional,51.15,,,,,,,fee schedule,
+Comprehen metabolic panel,80053,HCPCS,other,outpatient,,,10.56,51.15,Cigna,Hmo,42.25,,,,,,,fee schedule,
+Comprehen metabolic panel,80053,HCPCS,other,outpatient,,,10.56,51.15,Cigna,Ppo,42.25,,,,,,,fee schedule,
+Comprehen metabolic panel,80053,HCPCS,other,outpatient,,,10.56,51.15,Superior Healthplan,Ambetter Exchange,21.12,,,,,,,fee schedule,APC
+Comprehen metabolic panel,80053,HCPCS,other,outpatient,,,10.56,51.15,Unitedhealthcare,All Commercial Plans,10.56,,,,,,,fee schedule,
+Comprehen metabolic panel,80053,HCPCS,other,outpatient,,,10.56,51.15,Unitedhealthcare,Options Ppo,10.56,,,,,,,fee schedule,
+Complete cbc w/auto diff wbc,85025,HCPCS,other,outpatient,,,7.77,37.64,Aetna,Fully Insured Other Commercial Plan,23.65,,,,,,,fee schedule,
+Complete cbc w/auto diff wbc,85025,HCPCS,other,outpatient,,,7.77,37.64,Aetna,Hmo/Pos/Ppo,34.57,,,,,,,fee schedule,
+Complete cbc w/auto diff wbc,85025,HCPCS,other,outpatient,,,7.77,37.64,Aetna,Self Insured Other Commercial Plan,26.07,,,,,,,fee schedule,
+Complete cbc w/auto diff wbc,85025,HCPCS,other,outpatient,,,7.77,37.64,Bcbs,Blue Advantage Hmo,12.18,,,,,,,fee schedule,
+Complete cbc w/auto diff wbc,85025,HCPCS,other,outpatient,,,7.77,37.64,Bcbs,Blue Essentials Network Hmo,15.14,,,,,,,fee schedule,
+Complete cbc w/auto diff wbc,85025,HCPCS,other,outpatient,,,7.77,37.64,Bcbs,Ppo,16.83,,,,,,,fee schedule,
+Complete cbc w/auto diff wbc,85025,HCPCS,other,outpatient,,,7.77,37.64,Bcbs,Traditional,37.64,,,,,,,fee schedule,
+Complete cbc w/auto diff wbc,85025,HCPCS,other,outpatient,,,7.77,37.64,Cigna,Hmo,31.45,,,,,,,fee schedule,
+Complete cbc w/auto diff wbc,85025,HCPCS,other,outpatient,,,7.77,37.64,Cigna,Ppo,31.45,,,,,,,fee schedule,
+Complete cbc w/auto diff wbc,85025,HCPCS,other,outpatient,,,7.77,37.64,Superior Healthplan,Ambetter Exchange,15.54,,,,,,,fee schedule,APC
+Complete cbc w/auto diff wbc,85025,HCPCS,other,outpatient,,,7.77,37.64,Unitedhealthcare,All Commercial Plans,7.77,,,,,,,fee schedule,
+Complete cbc w/auto diff wbc,85025,HCPCS,other,outpatient,,,7.77,37.64,Unitedhealthcare,Options Ppo,7.77,,,,,,,fee schedule,
+Mri brain stem w/o dye,70551,HCPCS,other,outpatient,,,480.17,1365.38,Bcbs,Blue Advantage Hmo,913.28,,,,,,,fee schedule,
+Mri brain stem w/o dye,70551,HCPCS,other,outpatient,,,480.17,1365.38,Bcbs,Blue Essentials Network Hmo,786.51,,,,,,,fee schedule,
+Mri brain stem w/o dye,70551,HCPCS,other,outpatient,,,480.17,1365.38,Bcbs,Ppo,873.9,,,,,,,fee schedule,
+Mri brain stem w/o dye,70551,HCPCS,other,outpatient,,,480.17,1365.38,Bcbs,Traditional,1365.38,,,,,,,fee schedule,
+Mri brain stem w/o dye,70551,HCPCS,other,outpatient,,,480.17,1365.38,Superior Healthplan,Ambetter Exchange,480.17,,,,,,,fee schedule,APC
+Mri brain stem w/o & w/dye,70553,HCPCS,other,outpatient,,,702.08,2237.26,Bcbs,Blue Advantage Hmo,1496.47,,,,,,,fee schedule,
+Mri brain stem w/o & w/dye,70553,HCPCS,other,outpatient,,,702.08,2237.26,Bcbs,Blue Essentials Network Hmo,1288.74,,,,,,,fee schedule,
+Mri brain stem w/o & w/dye,70553,HCPCS,other,outpatient,,,702.08,2237.26,Bcbs,Ppo,1431.94,,,,,,,fee schedule,
+Mri brain stem w/o & w/dye,70553,HCPCS,other,outpatient,,,702.08,2237.26,Bcbs,Traditional,2237.26,,,,,,,fee schedule,
+Mri brain stem w/o & w/dye,70553,HCPCS,other,outpatient,,,702.08,2237.26,Superior Healthplan,Ambetter Exchange,702.08,,,,,,,fee schedule,APC
+Ct abd & pelv w/contrast,74177,HCPCS,other,outpatient,,,702.08,2237.26,Bcbs,Blue Advantage Hmo,1496.47,,,,,,,fee schedule,
+Ct abd & pelv w/contrast,74177,HCPCS,other,outpatient,,,702.08,2237.26,Bcbs,Blue Essentials Network Hmo,1288.74,,,,,,,fee schedule,
+Ct abd & pelv w/contrast,74177,HCPCS,other,outpatient,,,702.08,2237.26,Bcbs,Ppo,1431.94,,,,,,,fee schedule,
+Ct abd & pelv w/contrast,74177,HCPCS,other,outpatient,,,702.08,2237.26,Bcbs,Traditional,2237.26,,,,,,,fee schedule,
+Ct abd & pelv w/contrast,74177,HCPCS,other,outpatient,,,702.08,2237.26,Superior Healthplan,Ambetter Exchange,702.08,,,,,,,fee schedule,APC
+Knee arthroscopy/surgery,29881,HCPCS,other,outpatient,,,2890.75,18904.83,Bcbs,Blue Advantage Hmo,2890.75,,,,,,,fee schedule,
+Knee arthroscopy/surgery,29881,HCPCS,other,outpatient,,,2890.75,18904.83,Bcbs,Blue Essentials Network Hmo,5907.42,,,,,,,fee schedule,
+Knee arthroscopy/surgery,29881,HCPCS,other,outpatient,,,2890.75,18904.83,Bcbs,Ppo,6564.41,,,,,,,fee schedule,
+Knee arthroscopy/surgery,29881,HCPCS,other,outpatient,,,2890.75,18904.83,Bcbs,Traditional,18904.83,,,,,,,fee schedule,
+Knee arthroscopy/surgery,29881,HCPCS,other,outpatient,,,2890.75,18904.83,Superior Healthplan,Ambetter Exchange,6584.65,,,,,,,fee schedule,APC
+Knee arthroscopy/surgery,29881,HCPCS,other,outpatient,,,2890.75,18904.83,Unitedhealthcare,All Commercial Plans,9098.0,,,,,,,fee schedule,
+Knee arthroscopy/surgery,29881,HCPCS,other,outpatient,,,2890.75,18904.83,Unitedhealthcare,Options Ppo,11871.0,,,,,,,fee schedule,
+Diagnostic colonoscopy,45378,HCPCS,other,outpatient,,,806.66,5275.36,Bcbs,Blue Advantage Hmo,806.66,,,,,,,fee schedule,
+Diagnostic colonoscopy,45378,HCPCS,other,outpatient,,,806.66,5275.36,Bcbs,Blue Essentials Network Hmo,1648.45,,,,,,,fee schedule,
+Diagnostic colonoscopy,45378,HCPCS,other,outpatient,,,806.66,5275.36,Bcbs,Ppo,1831.78,,,,,,,fee schedule,
+Diagnostic colonoscopy,45378,HCPCS,other,outpatient,,,806.66,5275.36,Bcbs,Traditional,5275.36,,,,,,,fee schedule,
+Diagnostic colonoscopy,45378,HCPCS,other,outpatient,,,806.66,5275.36,Superior Healthplan,Ambetter Exchange,1871.47,,,,,,,fee schedule,APC
+Diagnostic colonoscopy,45378,HCPCS,other,outpatient,,,806.66,5275.36,Unitedhealthcare,All Commercial Plans,2761.0,,,,,,,fee schedule,
+Diagnostic colonoscopy,45378,HCPCS,other,outpatient,,,806.66,5275.36,Unitedhealthcare,Options Ppo,3607.0,,,,,,,fee schedule,
+Colonoscopy and biopsy,45380,HCPCS,other,outpatient,,,1060.46,6935.14,Bcbs,Blue Advantage Hmo,1060.46,,,,,,,fee schedule,
+Colonoscopy and biopsy,45380,HCPCS,other,outpatient,,,1060.46,6935.14,Bcbs,Blue Essentials Network Hmo,2167.11,,,,,,,fee schedule,
+Colonoscopy and biopsy,45380,HCPCS,other,outpatient,,,1060.46,6935.14,Bcbs,Ppo,2408.12,,,,,,,fee schedule,
+Colonoscopy and biopsy,45380,HCPCS,other,outpatient,,,1060.46,6935.14,Bcbs,Traditional,6935.14,,,,,,,fee schedule,
+Colonoscopy and biopsy,45380,HCPCS,other,outpatient,,,1060.46,6935.14,Superior Healthplan,Ambetter Exchange,2408.15,,,,,,,fee schedule,APC
+Colonoscopy and biopsy,45380,HCPCS,other,outpatient,,,1060.46,6935.14,Unitedhealthcare,All Commercial Plans,2761.0,,,,,,,fee schedule,
+Colonoscopy and biopsy,45380,HCPCS,other,outpatient,,,1060.46,6935.14,Unitedhealthcare,Options Ppo,3607.0,,,,,,,fee schedule,
+Major Hip And Knee Joint Replacement Or Reattachment Of Lower Extremity Without Mcc,470,MS-DRG,procedure,inpatient,,,28141.09,114386.66,Aetna,Fully Insured Other Commercial Plan,28141.09,,,,,,,fee schedule,
+Major Hip And Knee Joint Replacement Or Reattachment Of Lower Extremity Without Mcc,470,MS-DRG,procedure,inpatient,,,28141.09,114386.66,Aetna,Hmo/Pos/Ppo,41141.61,,,,,,,fee schedule,
+Major Hip And Knee Joint Replacement Or Reattachment Of Lower Extremity Without Mcc,470,MS-DRG,procedure,inpatient,,,28141.09,114386.66,Aetna,Self Insured Other Commercial Plan,31020.25,,,,,,,fee schedule,
+Major Hip And Knee Joint Replacement Or Reattachment Of Lower Extremity Without Mcc,470,MS-DRG,procedure,inpatient,,,28141.09,114386.66,Bcbs,Blue Advantage Hmo,32335.5,,,,,,,fee schedule,
+Major Hip And Knee Joint Replacement Or Reattachment Of Lower Extremity Without Mcc,470,MS-DRG,procedure,inpatient,,,28141.09,114386.66,Bcbs,Blue Essentials Network Hmo,44809.07,,,,,,,fee schedule,
+Major Hip And Knee Joint Replacement Or Reattachment Of Lower Extremity Without Mcc,470,MS-DRG,procedure,inpatient,,,28141.09,114386.66,Bcbs,Ppo,49787.86,,,,,,,fee schedule,
+Major Hip And Knee Joint Replacement Or Reattachment Of Lower Extremity Without Mcc,470,MS-DRG,procedure,inpatient,,,28141.09,114386.66,Bcbs,Traditional,114386.66,,,,,,,fee schedule,
+Major Hip And Knee Joint Replacement Or Reattachment Of Lower Extremity Without Mcc,470,MS-DRG,procedure,inpatient,,,28141.09,114386.66,Cigna,Hmo,44219.95,,,,,,,fee schedule,
+Major Hip And Knee Joint Replacement Or Reattachment Of Lower Extremity Without Mcc,470,MS-DRG,procedure,inpatient,,,28141.09,114386.66,Cigna,Ppo,61719.76,,,,,,,fee schedule,
+Major Hip And Knee Joint Replacement Or Reattachment Of Lower Extremity Without Mcc,470,MS-DRG,procedure,inpatient,,,28141.09,114386.66,Superior Healthplan,Ambetter Exchange,32855.54,,,,,,,fee schedule,MSDRG Base Rate
+Major Hip And Knee Joint Replacement Or Reattachment Of Lower Extremity Without Mcc,470,MS-DRG,procedure,inpatient,,,28141.09,114386.66,Unitedhealthcare,All Commercial Plans,47290.23,,,,,,,fee schedule,
+Major Hip And Knee Joint Replacement Or Reattachment Of Lower Extremity Without Mcc,470,MS-DRG,procedure,inpatient,,,28141.09,114386.66,Unitedhealthcare,Options Ppo,62129.11,,,,,,,fee schedule,
+Major Hip And Knee Joint Replacement Or Reattachment Of Lower Extremity Without Mcc,470,MS-DRG,procedure,inpatient,,,,,Aetna,Hmo/Pos/Ppo,,,[MSDRG Base Rate: FEE SCHEDULE] [C-Section 4 day stay-Case Rate: 11783 Days: 4 Additional Days: 1999] [Normal vag. Del. 2 day stay-Case Rate: 9106 Days: 2 Additional Days: 1999] [Normal Newborn-Per Diem: 1275] [Lower Level Neonate-Per Diem: 2785] [Higher Level Neonate-Per Diem: 4407] [Severe Level Neonate-per diem: 6364] [Alcohol/ Chemical Dependency-Per Diem: 1134] [Psych-Per Diem: 1649] [Rehab-Per Diem: 2737] [IP High Cost Drugs (%BC): 43.91] [Burn  (%BC): 76.26] [Trauma  (%BC): 76.26],,,,0,other,No services performed during 15-month lookback period.
+Major Hip And Knee Joint Replacement Or Reattachment Of Lower Extremity Without Mcc,470,MS-DRG,procedure,inpatient,,,,,Bcbs,Ppo,,,[Stop Loss: Total Charges > 250000 | Excess % of Charge: 45.3] [Lesser Than Charges paid at %: 100] [MSDRG Base Rate: FEE SCHEDULE] [Nursery  Level 1- Boarder-Per Diem: 2266] [Nursery  Level 2-Per Diem: 4413] [Nursery  Level 3-Per Diem: 5009] [Nursery  Level 4-NICU-Per Diem: 8086] [Alcohol/ Chemical Dependency-Per Diem: 1222] [Psych-Per Diem: 1631] [Rehab-Per Diem: 2741] [Bariatric Surgery-Case Rate: 19812] [Burn  (%BC): 88.5] [Transplants (%BC): 86.4] [Trauma  (%BC): 88.5] [All Other IP (%BC): 86.4],,,,0,other,No services performed during 15-month lookback period.
+Major Hip And Knee Joint Replacement Or Reattachment Of Lower Extremity Without Mcc,470,MS-DRG,procedure,inpatient,,,,,Cigna,Hmo,,,[Stop Loss: Total Charges > 250900 | Total % of Charge: 58] [Lesser Than Charges paid at %: 100] [MSDRG Base Rate: FEE SCHEDULE] [C-Section 4 day stay-Case Rate: 13600 Days: 4 Additional Days: 3350] [Normal vag. Del. 2 day stay-Case Rate: 10000 Days: 2 Additional Days: 3350] [Normal Newborn-Per Diem: 1265] [Lower Level Neonate-Per Diem: 4200] [Higher Level Neonate-Per Diem: 4200] [Severe Level Neonate-per diem: 5100] [Rehab-Per Diem: 2750] [SNF-Per Diem: 600] [Burn  (%BC): 86] [Trauma  (%BC): 86] [All Other IP (%BC): 60],,,,0,other,No services performed during 15-month lookback period.
+Major Hip And Knee Joint Replacement Or Reattachment Of Lower Extremity Without Mcc,470,MS-DRG,procedure,inpatient,,,,,Phcs,All Commercial Plans,,,[Burn  (%BC): 94.7] [Trauma  (%BC): 94.7] [All Other IP (%BC): 74.5],,,,0,other,No services performed during 15-month lookback period.
+Major Hip And Knee Joint Replacement Or Reattachment Of Lower Extremity Without Mcc,470,MS-DRG,procedure,inpatient,,,,,Unitedhealthcare,All Commercial Plans,,,[Stop Loss: Length of Stay > FeeSchedule days | Excess % of Charge: 4183] [Lesser Than Charges paid at %: 100] [MSDRG Base Rate: FEE SCHEDULE] [C-Section 4 day stay-Case Rate: 13275 Days: 4 Additional Days: 2253] [Normal vag. Del. 2 day stay-Case Rate: 10258 Days: 2 Additional Days: 2253] [Normal Newborn-Per Diem: 1460] [Nursery  Level 1- Boarder-Per Diem: 3190] [Nursery  Level 2-Per Diem: 5049] [Nursery  Level 3-Per Diem: 5049] [Nursery  Level 4-NICU-Per Diem: 7291] [Rehab-Per Diem: 1434] [SNF-Per Diem: 598] [Hospice-Per Diem: 538] [Bariatric Surgery-Case Rate: 25000] [Burn  (%BC): 83.20] [Trauma  (%BC): 83.20],,,,0,other,No services performed during 15-month lookback period.
+Percutaneous Cardiovascular Procedures With Drug-Eluting Stent Without Mcc,247,MS-DRG,procedure,inpatient,,,21369.76,79448.92,Bcbs,Blue Advantage Hmo,21369.76,,,,,,,fee schedule,
+Percutaneous Cardiovascular Procedures With Drug-Eluting Stent Without Mcc,247,MS-DRG,procedure,inpatient,,,21369.76,79448.92,Bcbs,Blue Essentials Network Hmo,44081.29,,,,,,,fee schedule,
+Percutaneous Cardiovascular Procedures With Drug-Eluting Stent Without Mcc,247,MS-DRG,procedure,inpatient,,,21369.76,79448.92,Bcbs,Ppo,48978.77,,,,,,,fee schedule,
+Percutaneous Cardiovascular Procedures With Drug-Eluting Stent Without Mcc,247,MS-DRG,procedure,inpatient,,,21369.76,79448.92,Bcbs,Traditional,79448.92,,,,,,,fee schedule,
+Percutaneous Cardiovascular Procedures With Drug-Eluting Stent Without Mcc,247,MS-DRG,procedure,inpatient,,,,,Aetna,Hmo/Pos/Ppo,,,[MSDRG Base Rate: FEE SCHEDULE] [C-Section 4 day stay-Case Rate: 11783 Days: 4 Additional Days: 1999] [Normal vag. Del. 2 day stay-Case Rate: 9106 Days: 2 Additional Days: 1999] [Normal Newborn-Per Diem: 1275] [Lower Level Neonate-Per Diem: 2785] [Higher Level Neonate-Per Diem: 4407] [Severe Level Neonate-per diem: 6364] [Alcohol/ Chemical Dependency-Per Diem: 1134] [Psych-Per Diem: 1649] [Rehab-Per Diem: 2737] [IP High Cost Drugs (%BC): 43.91] [Burn  (%BC): 76.26] [Trauma  (%BC): 76.26],,,,0,other,No services performed during 15-month lookback period.
+Percutaneous Cardiovascular Procedures With Drug-Eluting Stent Without Mcc,247,MS-DRG,procedure,inpatient,,,,,Bcbs,Ppo,,,[Stop Loss: Total Charges > 250000 | Excess % of Charge: 45.3] [Lesser Than Charges paid at %: 100] [MSDRG Base Rate: FEE SCHEDULE] [Nursery  Level 1- Boarder-Per Diem: 2266] [Nursery  Level 2-Per Diem: 4413] [Nursery  Level 3-Per Diem: 5009] [Nursery  Level 4-NICU-Per Diem: 8086] [Alcohol/ Chemical Dependency-Per Diem: 1222] [Psych-Per Diem: 1631] [Rehab-Per Diem: 2741] [Bariatric Surgery-Case Rate: 19812] [Burn  (%BC): 88.5] [Transplants (%BC): 86.4] [Trauma  (%BC): 88.5] [All Other IP (%BC): 86.4],,,,0,other,No services performed during 15-month lookback period.
+Percutaneous Cardiovascular Procedures With Drug-Eluting Stent Without Mcc,247,MS-DRG,procedure,inpatient,,,,,Cigna,Hmo,,,[Stop Loss: Total Charges > 250900 | Total % of Charge: 58] [Lesser Than Charges paid at %: 100] [MSDRG Base Rate: FEE SCHEDULE] [C-Section 4 day stay-Case Rate: 13600 Days: 4 Additional Days: 3350] [Normal vag. Del. 2 day stay-Case Rate: 10000 Days: 2 Additional Days: 3350] [Normal Newborn-Per Diem: 1265] [Lower Level Neonate-Per Diem: 4200] [Higher Level Neonate-Per Diem: 4200] [Severe Level Neonate-per diem: 5100] [Rehab-Per Diem: 2750] [SNF-Per Diem: 600] [Burn  (%BC): 86] [Trauma  (%BC): 86] [All Other IP (%BC): 60],,,,0,other,No services performed during 15-month lookback period.
+Percutaneous Cardiovascular Procedures With Drug-Eluting Stent Without Mcc,247,MS-DRG,procedure,inpatient,,,,,Phcs,All Commercial Plans,,,[Burn  (%BC): 94.7] [Trauma  (%BC): 94.7] [All Other IP (%BC): 74.5],,,,0,other,No services performed during 15-month lookback period.
+Percutaneous Cardiovascular Procedures With Drug-Eluting Stent Without Mcc,247,MS-DRG,procedure,inpatient,,,,,Unitedhealthcare,All Commercial Plans,,,[Stop Loss: Length of Stay > FeeSchedule days | Excess % of Charge: 4183] [Lesser Than Charges paid at %: 100] [MSDRG Base Rate: FEE SCHEDULE] [C-Section 4 day stay-Case Rate: 13275 Days: 4 Additional Days: 2253] [Normal vag. Del. 2 day stay-Case Rate: 10258 Days: 2 Additional Days: 2253] [Normal Newborn-Per Diem: 1460] [Nursery  Level 1- Boarder-Per Diem: 3190] [Nursery  Level 2-Per Diem: 5049] [Nursery  Level 3-Per Diem: 5049] [Nursery  Level 4-NICU-Per Diem: 7291] [Rehab-Per Diem: 1434] [SNF-Per Diem: 598] [Hospice-Per Diem: 538] [Bariatric Surgery-Case Rate: 25000] [Burn  (%BC): 83.20] [Trauma  (%BC): 83.20],,,,0,other,No services performed during 15-month lookback period.

@@ -1,0 +1,6 @@
+data/raw/
+*.json
+*.xls
+*.xlsx
+__pycache__/
+.DS_Store
