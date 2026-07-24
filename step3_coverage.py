@@ -20,8 +20,8 @@ Blending them back into one number after this was known would silently
 reintroduce the same distortion.
 
 Usage:
-    python step6_coverage.py data/raw/X.csv --skiprows 2
-    python step6_coverage.py data/raw/X.json --array-key standard_charge_information
+    python step3_coverage.py data/raw/X.csv --skiprows 2
+    python step3_coverage.py data/raw/X.json --array-key standard_charge_information
 
 Appends one row per file to data/extract/coverage_report.csv with separate
 device/procedure/other columns.

@@ -11,8 +11,8 @@ monotonic relationship, explaining hospitals like UT Southwestern and
 Methodist Dallas that don't fit cleanly into an ownership-type bucket.
 
 Usage:
-    python step8_payer_mix.py data/raw/X.csv --skiprows 2
-    python step8_payer_mix.py data/raw/X.json --array-key standard_charge_information
+    python step5_payer_mix.py data/raw/X.csv --skiprows 2
+    python step5_payer_mix.py data/raw/X.json --array-key standard_charge_information
 
 Appends one row per file to data/extract/payer_mix_report.csv.
 """

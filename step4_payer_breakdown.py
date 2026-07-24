@@ -12,8 +12,8 @@ mechanism into the draft until this actually runs - same discipline that
 caught the C1713 device-code artifact.
 
 Usage:
-    python step7_payer_breakdown.py data/raw/X.csv --skiprows 2
-    python step7_payer_breakdown.py data/raw/X.json --array-key standard_charge_information
+    python step4_payer_breakdown.py data/raw/X.csv --skiprows 2
+    python step4_payer_breakdown.py data/raw/X.json --array-key standard_charge_information
 """
 import re
 import sys

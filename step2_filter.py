@@ -5,8 +5,8 @@ service codes, streaming so a 1GB+ source file is never held in memory at
 once. Output goes to data/extract/<same-stem>.csv.
 
 Usage:
-    python step5_filter.py data/raw/X.csv --skiprows 2
-    python step5_filter.py data/raw/X.json --array-key standard_charge_information
+    python step2_filter.py data/raw/X.csv --skiprows 2
+    python step2_filter.py data/raw/X.json --array-key standard_charge_information
 
 Edit TARGET_CODES below to change the service list. Nothing else needs to
 change.
@@ -257,11 +257,11 @@ def main():
 
     if args.path.lower().endswith(".json"):
         if args.array_key is None:
-            sys.exit("JSON input requires --array-key (run step4_inspect.py first)")
+            sys.exit("JSON input requires --array-key (run step1_inspect.py first)")
         rows_scanned, rows_kept, found_codes, settings_seen = filter_json(args.path, args.array_key, out_path)
     else:
         if args.skiprows is None:
-            sys.exit("CSV input requires --skiprows (run step4_inspect.py first)")
+            sys.exit("CSV input requires --skiprows (run step1_inspect.py first)")
         rows_scanned, rows_kept, found_codes, settings_seen = filter_csv(args.path, args.skiprows, out_path)
 
     applicable = applicable_categories(settings_seen)
