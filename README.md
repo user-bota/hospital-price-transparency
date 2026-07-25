@@ -15,6 +15,10 @@ Starting in 2026, CMS added a new requirement for the mystery-formula rows: hosp
 
 That last detail matters for how to read this whole report. Because hospitals are *required* to fill in the actual-paid fields for every formula row, the fraction of a hospital's price list carrying that data is, in practice, just a measurement of **how much of that hospital's pricing is formula-based in the first place**, rather than flat-rate. This project's real question turned out to be simpler than it first sounds: **what fraction of a hospital's prices are "give us a real number" deals versus "trust our formula" deals, and why does that fraction vary so much from one hospital to the next?**
 
+Where this is written, for more info:
+- [CMS fact sheet on hospital price transparency](https://www.cms.gov/files/document/mln7215754-hospital-price-transparency.pdf) — the plain-language summary of the rule.
+- [45 CFR Part 180, Subpart C](https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-D/part-180) — the actual binding regulation defining what goes into a hospital's machine-readable file, including the 2026 actual-paid disclosure requirement.
+
 ## Part 2: What I Did
 
 I pulled and analyzed **12 hospitals** across the Dallas-Fort Worth metro area:
