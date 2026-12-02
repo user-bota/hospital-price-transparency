@@ -72,7 +72,7 @@ Dollar-valued rows where the methodology is `percent of total billed charges`:
 - BCBS: HCA 97% fee schedule, Huguley 98% fee schedule, Parkland 82% percent of charges.
 - UnitedHealthcare: MC Dallas 99.5% percent of charges, Huguley 95% fee schedule.
 
-The steady pattern is that Parkland is percent-of-charges-heavy with almost every insurer (46–100%), while JPS and Huguley almost never are. Both are "small," which argues against size as the driver.
+The steady pattern is that Parkland is percent-of-charges-heavy with almost every insurer (46–100%), while JPS and Huguley almost never are. Both are public safety-net hospitals in the smaller-system group (Parkland is a large hospital, but not part of a multi-hospital system), which argues against size as the driver.
 
 ## 5. Data quality
 

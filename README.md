@@ -4,11 +4,16 @@
 
 **Initial analysis** suggested that large systems negotiate almost everything as flat dollar rates. HCA's files looked 99.996% flat-dollar, while the public hospitals were about 8% formula-based. The share was nearly identical within each chain and lined up closely with system size. My working explanation was bargaining power: big chains can demand flat rates and small hospitals can't. Parts 1–7 below are that original analysis, kept as written.
 
-**A follow-up check of the methodology field** (`standard_charge|methodology`, the column that says what each rate is based on) showed that this explanation was wrong:
+**A follow-up check of the methodology field** (`standard_charge|methodology`, the column that says what each rate is based on) showed that this explanation was wrong. The two sets of numbers measure different things. Parts 1–7 measured how each rate shows up in the file: whether a row carries the actual-paid fields, which I used as a stand-in for "formula-based." The follow-up reads the methodology column, which says what the contract is based on. The two can disagree. For example, Parkland is ~92% flat-dollar by the first measure, but 86% of its rows are labeled percent of charges, mostly shown as a dollar amount next to the percentage.
+
+In the comparisons below, **large systems** are HCA (Medical City Dallas, Fort Worth, Plano), Baylor Scott & White (Baylor University Medical Center) and Texas Health Resources (Presbyterian Dallas and Plano), each with more than 4,000 beds systemwide. **Smaller systems and standalone hospitals** are Methodist (Dallas and Charlton), UT Southwestern, JPS, Parkland and Huguley, each with 1,800 or fewer. Size here means the contracting system, not the hospital; Parkland, for example, is a large hospital that isn't part of a multi-hospital chain.
+
+What the follow-up found:
 
 - **Large systems' files look mostly flat-dollar, but many of those rows are percent-of-charges contracts converted to dollars.** About half of HCA's rows (50–59%) and 82% of Baylor's are labeled "percent of total billed charges" yet appear as dollar amounts. Much of the original gap reflects how systems fill in the file, not what they negotiated.
-- **Underneath, large systems actually use more percent-of-charges contracts than smaller hospitals:** 55% of rows vs 41%, each hospital weighted equally. This also holds on the 2,595 billing codes that all 12 hospitals list.
-- **The pattern depends more on the insurer–hospital pair than on size.** The same insurer can be mostly flat-rate at one hospital and mostly percent-of-charges at another, and two small public hospitals (Parkland and JPS) sit at opposite extremes.
+- **Underneath, large systems actually use more percent-of-charges contracts than smaller systems and standalone hospitals:** 55% of rows vs 41%, each hospital weighted equally. This also holds on the 2,595 billing codes that all 12 hospitals list.
+- **The pattern depends more on the insurer–hospital pair than on size.** The same insurer can be mostly flat-rate at one hospital and mostly percent-of-charges at another, and two public safety-net hospitals (Parkland and JPS) sit at opposite extremes.
+- **The original coverage metric partly measured how hospitals fill in the file, not contract type.** Part 7 lists "I'm assuming perfect compliance, and I never checked it" as a limit. The follow-up is effectively that check. HCA reports percent-of-charges contracts as dollar amounts and leaves the actual-paid fields blank, so in the original numbers those rows look like flat-rate deals.
 
 **Caveats:** 12 hospitals in one metro area; one snapshot of files (Feb–May 2026); for some hospitals, what a rate is based on (billed charges vs. Medicare) was read from free-text notes, so those labels are approximate. Full tables and details are in [methodology_findings.md](methodology_findings.md).
 
@@ -54,6 +59,8 @@ I call the resulting percentage, the share of a hospital's price rows billed as 
 
 ## Part 3: What I Found
 
+> **Note:** the follow-up analysis changes how this section should be read. See the [summary](#how-knowable-are-hospital-prices-a-dallas-fort-worth-case-study) at the top.
+
 The headline result: **every hospital chain has its own number, and it's remarkably consistent within the chain, but wildly different between chains.**
 
 | Hospital | Chain | Procedure-code coverage |
@@ -92,6 +99,8 @@ I had three competing explanations along the way. Here's how each one died.
 
 ## Part 5: My Best Guess
 
+> **Note:** the follow-up analysis did not support this explanation: large systems turned out to use *more* percent-of-charges contracts, not fewer. See the [summary](#how-knowable-are-hospital-prices-a-dallas-fort-worth-case-study) at the top.
+
 **Bargaining power.** A giant hospital chain (HCA operates 190 hospitals nationally) can tell an insurance company: give us a straightforward, real price, or we walk away from the table entirely. A single small hospital, or a joint-venture facility that doesn't share in a bigger chain's leverage, can't make that threat. It has to take whatever arrangement it's offered, which more often means a formula deal instead of a flat rate. Under this reading, a *high* coverage number isn't a sign of anything virtuous about a hospital. It's a sign the hospital couldn't get a straight answer out of its insurers.
 
 I tested this using each hospital system's total number of licensed beds (a standard proxy for market/negotiating power) against its coverage number. The result was striking: **a correlation of -0.93** across the 7 truly independent contracting entities in my data. Bigger systems, dramatically lower coverage.
@@ -120,23 +129,20 @@ I'm including this section because it's the most honest part of the project, and
 - **Some of my measurements are themselves approximate.** Bed counts (my bargaining-power proxy) are solidly sourced for the big chains but rougher for Methodist and Huguley. My "public-patient share" classifier was hand-corrected for HCA specifically, after I caught the abbreviation problem; it's possible similar, smaller undercounts remain in the other hospitals' numbers.
 - **Rare codes are noisy.** One of my tracked procedures (a cardiac stent DRG) showed up at only a handful of hospitals. That could mean something about pricing transparency, or it could just mean it's a low-volume procedure. CMS itself flags low-count figures as statistically unreliable, and I can't fully rule that out here.
 - **I'm assuming perfect compliance, and I never checked it.** Coverage measures formula-based rows that carry the required actual-paid data. A hospital with formula deals that omitted those fields would be indistinguishable, in my numbers, from a hospital with no formula deals at all. I did not independently verify compliance for any hospital in this dataset.
+  - *Update, Dec 2026:* the follow-up analysis checked this. Hospitals such as HCA report percent-of-charges contracts as dollar amounts with no actual-paid data. The limit is real, and it explains much of the gap in Part 3.
 
 ## How to Run This
 
-The pipeline is five small Python scripts plus two shared modules (`code_classify.py`, `mrf_io.py`), run in order against a raw file in `data/raw/`:
+The pipeline is seven small Python scripts plus two shared modules (`code_classify.py`, `mrf_io.py`), run in order against a raw file in `data/raw/`:
 
 1. `step1_inspect.py <file>`: finds the header row (CSV) or the charge-records array key (JSON); tells you what to pass to everything else.
 2. `step2_filter.py <file> --skiprows N` (or `--array-key KEY`): pulls out rows matching the target procedure codes, tagged as device/procedure/other; writes to `data/extract/`.
 3. `step3_coverage.py <file> ...`: the headline metric, file-wide coverage split by device/procedure/other, logged to `data/extract/coverage_report.csv`.
 4. `step4_payer_breakdown.py <file> ...`: breaks the formula-deal rows down by payer, for checking a specific mechanism (e.g. "is this just Medicaid?").
 5. `step5_payer_mix.py <file> ...`: each hospital's overall payer mix (Medicaid/Medicare Advantage/ACA Exchange/commercial share), logged to `data/extract/payer_mix_report.csv`.
+6. `step6_methodology.py <file> ...`: tags every payer row by contract methodology, how the rate is reported (dollar / percentage / algorithm), and what the notes say it is based on; saves aggregated counts to `data/extract/methodology/`.
+7. `step7_methodology_report.py`: no arguments; reads all of step 6's output and prints the follow-up tables (methodology mix, reporting vs contract, common codes, within-insurer), also saved as CSVs in `data/extract/methodology/`.
 
 ## Update, Dec 2026: Follow-up Analysis
 
-A follow-up check of the contract methodology column (`standard_charge|methodology`) changes how the findings above should be read. The original analysis is left as written.
-
-- **The dollar-rate gap mostly comes from how systems fill in the file, not from their contracts.** About half of HCA's rows (50–59%) and 82% of Baylor's are labeled "percent of total billed charges," but almost all are reported as computed dollar amounts with no actual-paid data. Other hospitals report the same kind of contract with the percentage kept.
-- **The underlying contracts show large systems using more percent-of-charges contracts, not fewer:** 55% of rows vs 41% for smaller systems, each hospital weighted equally. This holds on the 2,595 billing codes common to all 12 hospitals. That cuts against the bargaining-power reading in Part 5.
-- **The pattern varies by insurer–hospital pair, not by system size.** The same insurer can be mostly flat-rate at one hospital and mostly percent-of-charges at another.
-
-Details, tables and caveats are in [methodology_findings.md](methodology_findings.md). The scripts are `step6_methodology.py` (extraction) and `step7_methodology_report.py` (tables).
+The summary at the top now reflects a follow-up analysis of the contract methodology column; Parts 1–7 are kept as originally written. Full tables, definitions and caveats are in [methodology_findings.md](methodology_findings.md).
