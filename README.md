@@ -1,6 +1,16 @@
 # How Knowable Are Hospital Prices? A Dallas-Fort Worth Case Study
 
-**Summary.** I pulled and analyzed the price-transparency files of 12 hospitals across Dallas-Fort Worth, measuring how much of each hospital's pricing is a flat dollar amount versus a percentage/algorithm-based deal. The short answer to this report's title: hospital prices are overwhelmingly knowable. Even the most formula-heavy hospital in this dataset is still ~92% flat-dollar, and HCA's hospitals are 99.996% flat-dollar. But the small remaining slice varies enormously: it's nearly identical across hospitals in the same corporate chain, and varies by up to ~2,000x between chains, with HCA near 0.004% formula-based while Dallas and Tarrant County's public hospitals sit near 8%. Neither the software used, ownership type (for-profit/nonprofit), nor patient income mix explains this. My best untested guess is negotiating leverage: bigger chains can demand flat rates, smaller and single hospitals can't.
+**Summary.** I pulled and analyzed the price-transparency files of 12 hospitals across Dallas-Fort Worth to measure how much of each hospital's pricing is a flat dollar amount versus a percentage or formula.
+
+**Initial analysis** suggested that large systems negotiate almost everything as flat dollar rates. HCA's files looked 99.996% flat-dollar, while the public hospitals were about 8% formula-based. The share was nearly identical within each chain and lined up closely with system size. My working explanation was bargaining power: big chains can demand flat rates and small hospitals can't. Parts 1–7 below are that original analysis, kept as written.
+
+**A follow-up check of the methodology field** (`standard_charge|methodology`, the column that says what each rate is based on) showed that this explanation was wrong:
+
+- **Large systems' files look mostly flat-dollar, but many of those rows are percent-of-charges contracts converted to dollars.** About half of HCA's rows (50–59%) and 82% of Baylor's are labeled "percent of total billed charges" yet appear as dollar amounts. Much of the original gap reflects how systems fill in the file, not what they negotiated.
+- **Underneath, large systems actually use more percent-of-charges contracts than smaller hospitals:** 55% of rows vs 41%, each hospital weighted equally. This also holds on the 2,595 billing codes that all 12 hospitals list.
+- **The pattern depends more on the insurer–hospital pair than on size.** The same insurer can be mostly flat-rate at one hospital and mostly percent-of-charges at another, and two small public hospitals (Parkland and JPS) sit at opposite extremes.
+
+**Caveats:** 12 hospitals in one metro area; one snapshot of files (Feb–May 2026); for some hospitals, what a rate is based on (billed charges vs. Medicare) was read from free-text notes, so those labels are approximate. Full tables and details are in [methodology_findings.md](methodology_findings.md).
 
 ## Part 1: The Setup
 
