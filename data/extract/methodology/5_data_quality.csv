@@ -1,0 +1,13 @@
+,hospital,entity,beds,updated,version,format,file_mb,payer_rows,pct_of_pooled,pct_blank_meth,pct_other_meth
+0,MC Dallas,HCA,50577,2026-03-01,3.0.0,json,1050.7,5102251,12.0,0.0,0.02
+1,MC Fort Worth,HCA,50577,2026-03-01,3.0.0,json,1255.0,5938258,13.9,0.0,0.03
+2,MC Plano,HCA,50577,2026-03-01,3.0.0,json,993.1,4917760,11.5,0.0,0.02
+3,Baylor UMC,BSW,5000,2026-02-18,3.0.0,csv,458.6,1851127,4.3,0.01,0.0
+4,THR Presby Dallas,THR,4250,2026-04-21,3.0.0,csv,2230.4,8350874,19.6,0.0,54.93
+5,THR Presby Plano,THR,4250,2026-04-21,3.0.0,csv,1953.2,7366704,17.3,0.0,49.0
+6,Methodist Dallas,Methodist,1800,2026-03-20,3.0.0,csv,574.3,1171521,2.7,0.0,12.74
+7,Methodist Charlton,Methodist,1800,2026-03-21,3.0.0,csv,371.9,732465,1.7,0.0,19.83
+8,UT Southwestern,UTSW,875,2026-03-10,3.0.0,csv,1483.8,5431906,12.7,0.0,50.63
+9,JPS,Public,782,2026-04-01,3.0.0,csv,38.0,144546,0.3,0.34,22.63
+10,Parkland,Public,782,2026-05-29,3.0.0,csv,532.9,1517377,3.6,0.0,5.26
+11,Huguley,Huguley,300,2026-04-01,3.0.0,json,20.2,95452,0.2,0.0,5.13

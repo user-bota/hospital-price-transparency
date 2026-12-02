@@ -4,3 +4,4 @@ data/raw/
 *.xlsx
 __pycache__/
 .DS_Store
+data/extract/methodology/*.pkl

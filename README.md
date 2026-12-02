@@ -120,3 +120,13 @@ The pipeline is five small Python scripts plus two shared modules (`code_classif
 3. `step3_coverage.py <file> ...`: the headline metric, file-wide coverage split by device/procedure/other, logged to `data/extract/coverage_report.csv`.
 4. `step4_payer_breakdown.py <file> ...`: breaks the formula-deal rows down by payer, for checking a specific mechanism (e.g. "is this just Medicaid?").
 5. `step5_payer_mix.py <file> ...`: each hospital's overall payer mix (Medicaid/Medicare Advantage/ACA Exchange/commercial share), logged to `data/extract/payer_mix_report.csv`.
+
+## Update, Dec 2026: Follow-up Analysis
+
+A follow-up check of the contract methodology column (`standard_charge|methodology`) changes how the findings above should be read. The original analysis is left as written.
+
+- **The dollar-rate gap mostly comes from how systems fill in the file, not from their contracts.** About half of HCA's rows (50–59%) and 82% of Baylor's are labeled "percent of total billed charges," but almost all are reported as computed dollar amounts with no actual-paid data. Other hospitals report the same kind of contract with the percentage kept.
+- **The underlying contracts show large systems using more percent-of-charges contracts, not fewer:** 55% of rows vs 41% for smaller systems, each hospital weighted equally. This holds on the 2,595 billing codes common to all 12 hospitals. That cuts against the bargaining-power reading in Part 5.
+- **The pattern varies by insurer–hospital pair, not by system size.** The same insurer can be mostly flat-rate at one hospital and mostly percent-of-charges at another.
+
+Details, tables and caveats are in [methodology_findings.md](methodology_findings.md). The scripts are `step6_methodology.py` (extraction) and `step7_methodology_report.py` (tables).

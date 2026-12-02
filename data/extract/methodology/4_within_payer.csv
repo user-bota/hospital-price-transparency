@@ -1,0 +1,349 @@
+,family,hospital,meth,n
+0,Aetna,Baylor UMC,case/per diem,6456
+1,Aetna,Baylor UMC,fee schedule,10729
+2,Aetna,Baylor UMC,percent of total billed charges,8641
+3,Aetna,Huguley,fee schedule,8133
+4,Aetna,Huguley,other,889
+5,Aetna,JPS,fee schedule,15131
+6,Aetna,JPS,other,4445
+7,Aetna,MC Dallas,case/per diem,158368
+8,Aetna,MC Dallas,fee schedule,23392
+9,Aetna,MC Dallas,other,695
+10,Aetna,MC Dallas,percent of total billed charges,30653
+11,Aetna,MC Fort Worth,case/per diem,158400
+12,Aetna,MC Fort Worth,fee schedule,23392
+13,Aetna,MC Fort Worth,other,695
+14,Aetna,MC Fort Worth,percent of total billed charges,19771
+15,Aetna,MC Plano,case/per diem,158345
+16,Aetna,MC Plano,fee schedule,23392
+17,Aetna,MC Plano,other,695
+18,Aetna,MC Plano,percent of total billed charges,25029
+19,Aetna,Methodist Charlton,fee schedule,6678
+20,Aetna,Methodist Charlton,other,5506
+21,Aetna,Methodist Charlton,percent of total billed charges,2564
+22,Aetna,Methodist Dallas,case/per diem,3682
+23,Aetna,Methodist Dallas,fee schedule,36804
+24,Aetna,Methodist Dallas,other,5679
+25,Aetna,Methodist Dallas,percent of total billed charges,17486
+26,Aetna,Parkland,case/per diem,88
+27,Aetna,Parkland,fee schedule,18315
+28,Aetna,Parkland,other,13348
+29,Aetna,Parkland,percent of total billed charges,43169
+30,Aetna,THR Presby Dallas,case/per diem,1824
+31,Aetna,THR Presby Dallas,fee schedule,3710
+32,Aetna,THR Presby Dallas,other,18032
+33,Aetna,THR Presby Dallas,percent of total billed charges,16216
+34,Aetna,THR Presby Plano,case/per diem,1828
+35,Aetna,THR Presby Plano,fee schedule,3852
+36,Aetna,THR Presby Plano,other,17344
+37,Aetna,THR Presby Plano,percent of total billed charges,15386
+38,Aetna,UT Southwestern,case/per diem,1930
+39,Aetna,UT Southwestern,fee schedule,60176
+40,Aetna,UT Southwestern,other,12677
+41,Aetna,UT Southwestern,percent of total billed charges,5233
+42,BCBS,Baylor UMC,case/per diem,18274
+43,BCBS,Baylor UMC,fee schedule,45168
+44,BCBS,Baylor UMC,percent of total billed charges,10240
+45,BCBS,Huguley,fee schedule,42108
+46,BCBS,Huguley,other,889
+47,BCBS,JPS,fee schedule,40185
+48,BCBS,JPS,other,3556
+49,BCBS,JPS,percent of total billed charges,889
+50,BCBS,MC Dallas,case/per diem,1025
+51,BCBS,MC Dallas,fee schedule,367580
+52,BCBS,MC Dallas,percent of total billed charges,9775
+53,BCBS,MC Fort Worth,case/per diem,1025
+54,BCBS,MC Fort Worth,fee schedule,362755
+55,BCBS,MC Fort Worth,percent of total billed charges,6783
+56,BCBS,MC Plano,case/per diem,1025
+57,BCBS,MC Plano,fee schedule,362869
+58,BCBS,MC Plano,percent of total billed charges,8364
+59,BCBS,Methodist Charlton,case/per diem,315
+60,BCBS,Methodist Charlton,fee schedule,28669
+61,BCBS,Methodist Charlton,other,3732
+62,BCBS,Methodist Charlton,percent of total billed charges,8015
+63,BCBS,Methodist Dallas,case/per diem,315
+64,BCBS,Methodist Dallas,fee schedule,28676
+65,BCBS,Methodist Dallas,other,3844
+66,BCBS,Methodist Dallas,percent of total billed charges,8043
+67,BCBS,Parkland,case/per diem,663
+68,BCBS,Parkland,fee schedule,14026
+69,BCBS,Parkland,percent of total billed charges,65459
+70,BCBS,THR Presby Dallas,case/per diem,39648
+71,BCBS,THR Presby Dallas,fee schedule,19606
+72,BCBS,THR Presby Dallas,other,30292
+73,BCBS,THR Presby Dallas,percent of total billed charges,5173
+74,BCBS,THR Presby Plano,case/per diem,39512
+75,BCBS,THR Presby Plano,fee schedule,19646
+76,BCBS,THR Presby Plano,other,29216
+77,BCBS,THR Presby Plano,percent of total billed charges,4790
+78,BCBS,UT Southwestern,case/per diem,27061
+79,BCBS,UT Southwestern,fee schedule,99080
+80,BCBS,UT Southwestern,other,26765
+81,BCBS,UT Southwestern,percent of total billed charges,1253
+82,BSW Health Plan,Baylor UMC,case/per diem,4586
+83,BSW Health Plan,Baylor UMC,fee schedule,42096
+84,BSW Health Plan,Baylor UMC,percent of total billed charges,19467
+85,BSW Health Plan,JPS,fee schedule,770
+86,BSW Health Plan,JPS,other,1778
+87,BSW Health Plan,Methodist Charlton,fee schedule,2256
+88,BSW Health Plan,Methodist Charlton,other,1866
+89,BSW Health Plan,Methodist Dallas,case/per diem,240
+90,BSW Health Plan,Methodist Dallas,fee schedule,6029
+91,BSW Health Plan,Methodist Dallas,other,1922
+92,BSW Health Plan,Methodist Dallas,percent of total billed charges,1479
+93,Cigna,Baylor UMC,case/per diem,7480
+94,Cigna,Baylor UMC,fee schedule,512
+95,Cigna,Baylor UMC,percent of total billed charges,17780
+96,Cigna,Huguley,fee schedule,3812
+97,Cigna,Huguley,other,889
+98,Cigna,JPS,fee schedule,7622
+99,Cigna,JPS,other,1778
+100,Cigna,JPS,percent of total billed charges,889
+101,Cigna,MC Dallas,case/per diem,269633
+102,Cigna,MC Dallas,fee schedule,30510
+103,Cigna,MC Dallas,percent of total billed charges,26224
+104,Cigna,MC Fort Worth,case/per diem,269414
+105,Cigna,MC Fort Worth,fee schedule,30510
+106,Cigna,MC Fort Worth,percent of total billed charges,16937
+107,Cigna,MC Plano,case/per diem,269195
+108,Cigna,MC Plano,fee schedule,30510
+109,Cigna,MC Plano,percent of total billed charges,16904
+110,Cigna,Methodist Charlton,case/per diem,744
+111,Cigna,Methodist Charlton,fee schedule,6723
+112,Cigna,Methodist Charlton,other,4799
+113,Cigna,Methodist Charlton,percent of total billed charges,41
+114,Cigna,Methodist Dallas,case/per diem,744
+115,Cigna,Methodist Dallas,fee schedule,6703
+116,Cigna,Methodist Dallas,other,4967
+117,Cigna,Methodist Dallas,percent of total billed charges,45
+118,Cigna,Parkland,percent of total billed charges,31209
+119,Cigna,THR Presby Dallas,case/per diem,2272
+120,Cigna,THR Presby Dallas,fee schedule,3198
+121,Cigna,THR Presby Dallas,other,19114
+122,Cigna,THR Presby Dallas,percent of total billed charges,15136
+123,Cigna,THR Presby Plano,case/per diem,2298
+124,Cigna,THR Presby Plano,fee schedule,3278
+125,Cigna,THR Presby Plano,other,9214
+126,Cigna,THR Presby Plano,percent of total billed charges,14340
+127,Cigna,UT Southwestern,case/per diem,777
+128,Cigna,UT Southwestern,fee schedule,15921
+129,Cigna,UT Southwestern,other,23709
+130,Cigna,UT Southwestern,percent of total billed charges,3993
+131,Humana,Baylor UMC,case/per diem,1491
+132,Humana,Baylor UMC,fee schedule,10448
+133,Humana,Baylor UMC,percent of total billed charges,10133
+134,Humana,JPS,fee schedule,770
+135,Humana,MC Dallas,case/per diem,26312
+136,Humana,MC Dallas,fee schedule,37546
+137,Humana,MC Dallas,percent of total billed charges,801
+138,Humana,MC Fort Worth,case/per diem,26312
+139,Humana,MC Fort Worth,fee schedule,37546
+140,Humana,MC Fort Worth,percent of total billed charges,505
+141,Humana,MC Plano,case/per diem,26312
+142,Humana,MC Plano,fee schedule,37546
+143,Humana,MC Plano,percent of total billed charges,725
+144,Humana,Methodist Charlton,fee schedule,9024
+145,Humana,Methodist Charlton,other,7464
+146,Humana,Methodist Dallas,fee schedule,6747
+147,Humana,Methodist Dallas,other,5766
+148,Humana,THR Presby Dallas,case/per diem,12809
+149,Humana,THR Presby Dallas,other,4937
+150,Humana,THR Presby Plano,case/per diem,12765
+151,Humana,THR Presby Plano,other,4777
+152,Humana,UT Southwestern,case/per diem,771
+153,Humana,UT Southwestern,fee schedule,17169
+154,Humana,UT Southwestern,other,9771
+155,Molina,Baylor UMC,case/per diem,759
+156,Molina,Baylor UMC,fee schedule,10448
+157,Molina,JPS,fee schedule,9370
+158,Molina,JPS,other,2667
+159,Molina,MC Dallas,case/per diem,142
+160,Molina,MC Dallas,fee schedule,109085
+161,Molina,MC Dallas,percent of total billed charges,1367
+162,Molina,MC Fort Worth,case/per diem,142
+163,Molina,MC Fort Worth,fee schedule,109085
+164,Molina,MC Fort Worth,percent of total billed charges,1367
+165,Molina,MC Plano,case/per diem,142
+166,Molina,MC Plano,fee schedule,109085
+167,Molina,MC Plano,percent of total billed charges,1369
+168,Molina,Methodist Charlton,case/per diem,7
+169,Molina,Methodist Charlton,fee schedule,7256
+170,Molina,Methodist Charlton,other,3686
+171,Molina,Methodist Charlton,percent of total billed charges,1909
+172,Molina,Methodist Dallas,case/per diem,7
+173,Molina,Methodist Dallas,fee schedule,7250
+174,Molina,Methodist Dallas,other,3798
+175,Molina,Methodist Dallas,percent of total billed charges,1917
+176,Molina,Parkland,case/per diem,794
+177,Molina,Parkland,fee schedule,19405
+178,Molina,Parkland,other,14776
+179,Molina,Parkland,percent of total billed charges,52362
+180,Molina,THR Presby Dallas,case/per diem,12809
+181,Molina,THR Presby Dallas,fee schedule,6691
+182,Molina,THR Presby Dallas,other,9716
+183,Molina,THR Presby Dallas,percent of total billed charges,1463
+184,Molina,THR Presby Plano,case/per diem,12765
+185,Molina,THR Presby Plano,fee schedule,6687
+186,Molina,THR Presby Plano,other,9384
+187,Molina,THR Presby Plano,percent of total billed charges,1324
+188,Molina,UT Southwestern,case/per diem,775
+189,Molina,UT Southwestern,fee schedule,36546
+190,Molina,UT Southwestern,other,14769
+191,Molina,UT Southwestern,percent of total billed charges,1182
+192,Other,Baylor UMC,case/per diem,9213
+193,Other,Baylor UMC,fee schedule,63200
+194,Other,Baylor UMC,other,13
+195,Other,Baylor UMC,percent of total billed charges,156455
+196,Other,Huguley,other,889
+197,Other,JPS,fee schedule,770
+198,Other,JPS,other,1778
+199,Other,JPS,percent of total billed charges,889
+200,Other,MC Dallas,case/per diem,431188
+201,Other,MC Dallas,fee schedule,470789
+202,Other,MC Dallas,other,107
+203,Other,MC Dallas,percent of total billed charges,188058
+204,Other,MC Fort Worth,case/per diem,437727
+205,Other,MC Fort Worth,fee schedule,470790
+206,Other,MC Fort Worth,other,107
+207,Other,MC Fort Worth,percent of total billed charges,116618
+208,Other,MC Plano,case/per diem,430360
+209,Other,MC Plano,fee schedule,452919
+210,Other,MC Plano,other,107
+211,Other,MC Plano,percent of total billed charges,138643
+212,Other,Methodist Charlton,case/per diem,916
+213,Other,Methodist Charlton,fee schedule,83845
+214,Other,Methodist Charlton,other,65245
+215,Other,Methodist Charlton,percent of total billed charges,6271
+216,Other,Methodist Dallas,case/per diem,1389
+217,Other,Methodist Dallas,fee schedule,88899
+218,Other,Methodist Dallas,other,65339
+219,Other,Methodist Dallas,percent of total billed charges,9293
+220,Other,Parkland,case/per diem,171
+221,Other,Parkland,fee schedule,38099
+222,Other,Parkland,other,17764
+223,Other,Parkland,percent of total billed charges,93369
+224,Other,THR Presby Dallas,case/per diem,33295
+225,Other,THR Presby Dallas,fee schedule,8875
+226,Other,THR Presby Dallas,other,52885
+227,Other,THR Presby Dallas,percent of total billed charges,75206
+228,Other,THR Presby Plano,case/per diem,33158
+229,Other,THR Presby Plano,fee schedule,8909
+230,Other,THR Presby Plano,other,14161
+231,Other,THR Presby Plano,percent of total billed charges,72420
+232,Other,UT Southwestern,case/per diem,9183
+233,Other,UT Southwestern,fee schedule,138762
+234,Other,UT Southwestern,other,91068
+235,Other,UT Southwestern,percent of total billed charges,104000
+236,Superior/Centene/Ambetter,Baylor UMC,case/per diem,1518
+237,Superior/Centene/Ambetter,Baylor UMC,fee schedule,24736
+238,Superior/Centene/Ambetter,Baylor UMC,percent of total billed charges,9106
+239,Superior/Centene/Ambetter,Huguley,fee schedule,8540
+240,Superior/Centene/Ambetter,JPS,fee schedule,10167
+241,Superior/Centene/Ambetter,JPS,other,4445
+242,Superior/Centene/Ambetter,MC Dallas,case/per diem,110525
+243,Superior/Centene/Ambetter,MC Dallas,fee schedule,28568
+244,Superior/Centene/Ambetter,MC Dallas,percent of total billed charges,25318
+245,Superior/Centene/Ambetter,MC Fort Worth,case/per diem,5105
+246,Superior/Centene/Ambetter,MC Fort Worth,fee schedule,28568
+247,Superior/Centene/Ambetter,MC Fort Worth,percent of total billed charges,16988
+248,Superior/Centene/Ambetter,MC Plano,case/per diem,5105
+249,Superior/Centene/Ambetter,MC Plano,fee schedule,28568
+250,Superior/Centene/Ambetter,MC Plano,percent of total billed charges,20676
+251,Superior/Centene/Ambetter,Methodist Charlton,case/per diem,7
+252,Superior/Centene/Ambetter,Methodist Charlton,fee schedule,9512
+253,Superior/Centene/Ambetter,Methodist Charlton,other,5552
+254,Superior/Centene/Ambetter,Methodist Charlton,percent of total billed charges,1909
+255,Superior/Centene/Ambetter,Methodist Dallas,case/per diem,7
+256,Superior/Centene/Ambetter,Methodist Dallas,fee schedule,9492
+257,Superior/Centene/Ambetter,Methodist Dallas,other,5720
+258,Superior/Centene/Ambetter,Methodist Dallas,percent of total billed charges,1917
+259,Superior/Centene/Ambetter,Parkland,case/per diem,107
+260,Superior/Centene/Ambetter,Parkland,fee schedule,13496
+261,Superior/Centene/Ambetter,Parkland,other,8783
+262,Superior/Centene/Ambetter,Parkland,percent of total billed charges,19327
+263,Superior/Centene/Ambetter,THR Presby Dallas,case/per diem,25618
+264,Superior/Centene/Ambetter,THR Presby Dallas,fee schedule,6691
+265,Superior/Centene/Ambetter,THR Presby Dallas,other,14653
+266,Superior/Centene/Ambetter,THR Presby Dallas,percent of total billed charges,1463
+267,Superior/Centene/Ambetter,THR Presby Plano,case/per diem,25530
+268,Superior/Centene/Ambetter,THR Presby Plano,fee schedule,6687
+269,Superior/Centene/Ambetter,THR Presby Plano,other,14161
+270,Superior/Centene/Ambetter,THR Presby Plano,percent of total billed charges,1324
+271,Superior/Centene/Ambetter,UT Southwestern,case/per diem,1547
+272,Superior/Centene/Ambetter,UT Southwestern,fee schedule,52093
+273,Superior/Centene/Ambetter,UT Southwestern,other,20775
+274,Superior/Centene/Ambetter,UT Southwestern,percent of total billed charges,2676
+275,UnitedHealthcare,Baylor UMC,case/per diem,12943
+276,UnitedHealthcare,Baylor UMC,fee schedule,28076
+277,UnitedHealthcare,Baylor UMC,other,9
+278,UnitedHealthcare,Baylor UMC,percent of total billed charges,19376
+279,UnitedHealthcare,Huguley,fee schedule,17924
+280,UnitedHealthcare,Huguley,other,889
+281,UnitedHealthcare,JPS,fee schedule,770
+282,UnitedHealthcare,JPS,other,3556
+283,UnitedHealthcare,MC Dallas,case/per diem,20
+284,UnitedHealthcare,MC Dallas,fee schedule,22
+285,UnitedHealthcare,MC Dallas,other,18
+286,UnitedHealthcare,MC Dallas,percent of total billed charges,11461
+287,UnitedHealthcare,MC Fort Worth,case/per diem,582
+288,UnitedHealthcare,MC Fort Worth,other,750
+289,UnitedHealthcare,MC Fort Worth,percent of total billed charges,3715
+290,UnitedHealthcare,Methodist Charlton,case/per diem,27
+291,UnitedHealthcare,Methodist Charlton,fee schedule,18536
+292,UnitedHealthcare,Methodist Charlton,other,12996
+293,UnitedHealthcare,Methodist Charlton,percent of total billed charges,1909
+294,UnitedHealthcare,Methodist Dallas,case/per diem,27
+295,UnitedHealthcare,Methodist Dallas,fee schedule,18488
+296,UnitedHealthcare,Methodist Dallas,other,13388
+297,UnitedHealthcare,Methodist Dallas,percent of total billed charges,1917
+298,UnitedHealthcare,Parkland,case/per diem,5
+299,UnitedHealthcare,Parkland,fee schedule,1497
+300,UnitedHealthcare,Parkland,other,721
+301,UnitedHealthcare,Parkland,percent of total billed charges,35620
+302,UnitedHealthcare,THR Presby Dallas,case/per diem,42340
+303,UnitedHealthcare,THR Presby Dallas,fee schedule,10471
+304,UnitedHealthcare,THR Presby Dallas,other,25157
+305,UnitedHealthcare,THR Presby Dallas,percent of total billed charges,2357
+306,UnitedHealthcare,THR Presby Plano,case/per diem,42068
+307,UnitedHealthcare,THR Presby Plano,fee schedule,10591
+308,UnitedHealthcare,THR Presby Plano,other,24327
+309,UnitedHealthcare,THR Presby Plano,percent of total billed charges,2162
+310,UnitedHealthcare,UT Southwestern,case/per diem,9226
+311,UnitedHealthcare,UT Southwestern,fee schedule,102539
+312,UnitedHealthcare,UT Southwestern,other,14548
+313,UnitedHealthcare,UT Southwestern,percent of total billed charges,12245
+314,Wellpoint/Amerigroup,Baylor UMC,case/per diem,759
+315,Wellpoint/Amerigroup,Baylor UMC,fee schedule,14288
+316,Wellpoint/Amerigroup,Baylor UMC,percent of total billed charges,7570
+317,Wellpoint/Amerigroup,JPS,fee schedule,9397
+318,Wellpoint/Amerigroup,JPS,other,2667
+319,Wellpoint/Amerigroup,MC Dallas,case/per diem,58
+320,Wellpoint/Amerigroup,MC Dallas,fee schedule,52762
+321,Wellpoint/Amerigroup,MC Dallas,percent of total billed charges,38
+322,Wellpoint/Amerigroup,MC Fort Worth,case/per diem,58
+323,Wellpoint/Amerigroup,MC Fort Worth,fee schedule,52762
+324,Wellpoint/Amerigroup,MC Fort Worth,percent of total billed charges,38
+325,Wellpoint/Amerigroup,MC Plano,case/per diem,58
+326,Wellpoint/Amerigroup,MC Plano,fee schedule,52762
+327,Wellpoint/Amerigroup,MC Plano,percent of total billed charges,38
+328,Wellpoint/Amerigroup,Methodist Charlton,fee schedule,4467
+329,Wellpoint/Amerigroup,Methodist Charlton,other,3686
+330,Wellpoint/Amerigroup,Methodist Dallas,fee schedule,4454
+331,Wellpoint/Amerigroup,Methodist Dallas,other,3798
+332,Wellpoint/Amerigroup,Parkland,case/per diem,114
+333,Wellpoint/Amerigroup,Parkland,fee schedule,18883
+334,Wellpoint/Amerigroup,Parkland,other,21230
+335,Wellpoint/Amerigroup,Parkland,percent of total billed charges,43108
+336,Wellpoint/Amerigroup,THR Presby Dallas,case/per diem,12809
+337,Wellpoint/Amerigroup,THR Presby Dallas,fee schedule,6691
+338,Wellpoint/Amerigroup,THR Presby Dallas,other,9716
+339,Wellpoint/Amerigroup,THR Presby Dallas,percent of total billed charges,1463
+340,Wellpoint/Amerigroup,THR Presby Plano,case/per diem,12765
+341,Wellpoint/Amerigroup,THR Presby Plano,fee schedule,6687
+342,Wellpoint/Amerigroup,THR Presby Plano,other,9384
+343,Wellpoint/Amerigroup,THR Presby Plano,percent of total billed charges,1324
+344,Wellpoint/Amerigroup,UT Southwestern,case/per diem,774
+345,Wellpoint/Amerigroup,UT Southwestern,fee schedule,36546
+346,Wellpoint/Amerigroup,UT Southwestern,other,9105
+347,Wellpoint/Amerigroup,UT Southwestern,percent of total billed charges,6847
